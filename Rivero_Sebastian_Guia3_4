@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main()
+{
+    float fuerza, area, presion;
+    printf("Ingrese fuerza (N) y superficie (m2): ");
+    scanf("%f %f", &fuerza, &area);
+    if (area == 0) {
+        printf("Area invalida\n");
+    } else {
+        presion = fuerza / area;
+        printf("Presion: %.2f\n", presion);
+    }
+    return 0;
+}

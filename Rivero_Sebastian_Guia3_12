@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+int main() 
+{
+    float Sup1, Sup2, Sup3, Dens1, Dens2, Dens3;
+    int Pob1, Pob2, Pob3;
+    printf("Ingrese superficie y poblacion del pais 1: ");
+    scanf("%f %d", &Sup1, &Pob1);
+    printf("Ingrese superficie y poblacion del pais 2: ");
+    scanf("%f %d", &Sup2, &Pob2);
+    printf("Ingrese superficie y poblacion del pais 3: ");
+    scanf("%f %d", &Sup3, &Pob3);
+    Dens1 = Pob1 / Sup1;
+    Dens2 = Pob2 / Sup2;
+    Dens3 = Pob3 / Sup3;
+    if (Dens1 >= Dens2 && Dens1 >= Dens3) {
+        printf("El pais mas densamente poblado es el pais 1 con densidad: %.2f\n", Dens1);
+    } else {
+        if (Dens2 >= Dens1 && Dens2 >= Dens3) {
+            printf("El pais mas densamente poblado es el pais 2 con densidad: %.2f\n", Dens2);
+        } else {
+            printf("El pais mas densamente poblado es el pais 3 con densidad: %.2f\n", Dens3);
+        }
+    }
+    return 0;
+}

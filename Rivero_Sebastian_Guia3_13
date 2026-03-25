@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main() 
+{
+    float A, B, C;
+    printf("Ingrese tres valores: ");
+    scanf("%f %f %f", &A, &B, &C);
+    if (A == B && B == C) {
+        printf("Los tres son iguales\n");
+    } else {
+        if (A != B && A != C && B != C) {
+            printf("Todos distintos entre si\n");
+        } else {
+            printf("Dos iguales y uno distinto\n");
+        }
+    }
+    return 0;
+}

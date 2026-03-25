@@ -1,0 +1,33 @@
+#include <stdio.h>
+
+int main() 
+{
+    int Horas, Edad;
+    float CostoBase, PorcDesc, Desc, CostoNeto, Imp, CostoTotal;
+    printf("Ingrese la edad y la cantidad de horas (minimo 20): ");
+    scanf("%d %d", &Edad, &Horas);
+    if (Horas < 20) {
+        printf("Promocion no valida\n");
+    } else {
+        CostoBase = Horas * 50.0;
+        PorcDesc = 0.0;
+        if (Edad >= 70) {
+            PorcDesc = 0.50;
+        } else {
+            if (Edad >= 60) {
+                PorcDesc = 0.30;
+            } else {
+                if (Edad >= 50) {
+                    PorcDesc = 0.20;
+                }
+            }
+        }
+        Desc = CostoBase * PorcDesc;
+        CostoNeto = CostoBase - Desc;
+        Imp = CostoNeto * 0.33;
+        CostoTotal = CostoNeto + Imp;
+        printf("Importe sin impuestos (neto): $%.2f\n", CostoNeto);
+        printf("Importe total con impuestos: $%.2f\n", CostoTotal);
+    }
+    return 0;
+}

@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main() 
+{
+    float SueldoBasico, AdicHijos, AdicCateg, SueldoTotal;
+    int Categ, CantHijos;
+    printf("Ingrese sueldo basico, categoria (1/2/otro) y cantidad de hijos: ");
+    scanf("%f %d %d", &SueldoBasico, &Categ, &CantHijos);
+    AdicHijos = CantHijos * 300.0;
+    if (CantHijos > 4) {
+        AdicHijos = AdicHijos + 200.0;
+    }
+    if (Categ == 1) {
+        AdicCateg = SueldoBasico * 0.10;
+    } else if (Categ == 2) {
+        AdicCateg = SueldoBasico * 0.20;
+    } else {
+        AdicCateg = 0.0;
+    }
+    SueldoTotal = SueldoBasico + AdicHijos + AdicCateg;
+    printf("Tu sueldo total junto con los bonos es: $%.2f\n", SueldoTotal);
+    return 0;
+}

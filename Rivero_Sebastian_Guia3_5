@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main()
+{
+    float r1, r2, r3, r4, r5, total;
+    printf("Ingrese las 5 resistencias en ohm: ");
+    scanf("%f %f %f %f %f", &r1, &r2, &r3, &r4, &r5);
+    total = r1 + r2 + r3 + r4 + r5;
+    printf("R1: %.2f\nR2: %.2f\nR3: %.2f\nR4: %.2f\nR5: %.2f\n", r1, r2, r3, r4, r5);
+    printf("Resistencia total: %.2f\n", total);
+    return 0;
+}

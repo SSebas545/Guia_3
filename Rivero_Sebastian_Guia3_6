@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() 
+{
+    int n;
+    float resultado;
+    printf("Ingrese un valor entero: ");
+    scanf("%d", &n);
+    resultado = n / 8.0;
+    printf("Octava parte: %.4f\n", resultado);
+    return 0;
+}

@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main() 
+{
+    float N1, N2, N3;
+    printf("Ingrese tres numeros: ");
+    scanf("%f %f %f", &N1, &N2, &N3);
+    if (N1 < N2 && N2 < N3) {
+        printf("Ingresados en forma ascendente\n");
+    } else {
+        printf("No estan en forma ascendente\n");
+    }
+    return 0;
+}

@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main() 
+{
+    int Horas, Minutos, Segundos, UnidadFinal;
+    float Resultado;
+    printf("Ingrese horas, minutos y segundos: ");
+    scanf("%d %d %d", &Horas, &Minutos, &Segundos);
+    printf("Ingrese unidad final (1=segundos, 2=minutos, 3=horas): ");
+    scanf("%d", &UnidadFinal);
+    if (UnidadFinal == 1) {
+        Resultado = Horas * 3600 + Minutos * 60 + Segundos;
+        printf("Total en segundos: %.2f\n", Resultado);
+    } else {
+        if (UnidadFinal == 2) {
+            Resultado = Horas * 60 + Minutos + Segundos / 60.0;
+            printf("Total en minutos: %.2f\n", Resultado);
+        } else {
+            if (UnidadFinal == 3) {
+                Resultado = Horas + Minutos / 60.0 + Segundos / 3600.0;
+                printf("Total en horas: %.4f\n", Resultado);
+            } else {
+                printf("Unidad final invalida\n");
+            }
+        }
+    }
+    return 0;
+}

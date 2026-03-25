@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main()
+{
+    int hombres, mujeres, total;
+    float porc_hombres, porc_mujeres;
+    printf("Ingrese cantidad de hombres y mujeres: ");
+    scanf("%d %d", &hombres, &mujeres);
+    total = hombres + mujeres;
+    if (total == 0) {
+        printf("No hay postulantes\n");
+    } else {
+        porc_hombres = (double)hombres * 100.0 / total;
+        porc_mujeres = (double)mujeres * 100.0 / total;
+        printf("Porcentaje hombres: %.2f%%\n", porc_hombres);
+        printf("Porcentaje mujeres: %.2f%%\n", porc_mujeres);
+    }
+    return 0;
+}

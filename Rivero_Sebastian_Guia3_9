@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main() 
+{
+    float Horas, ValorHora, Sueldo;
+    char Categoria;
+    printf("Ingrese la categoria (A/B/C) y las horas trabajadas: ");
+    scanf(" %c %f", &Categoria, &Horas);
+    if (Categoria == 'A' || Categoria == 'a') {
+        ValorHora = 200.0;
+    } else if (Categoria == 'B' || Categoria == 'b') {
+        ValorHora = 180.0;
+    } else if (Categoria == 'C' || Categoria == 'c') {
+        ValorHora = 150.0;
+    } else {
+        ValorHora = 0.0;
+    }
+    Sueldo = Horas * ValorHora;
+    printf("El sueldo ganado es: $%.2f\n", Sueldo);
+    return 0;
+}

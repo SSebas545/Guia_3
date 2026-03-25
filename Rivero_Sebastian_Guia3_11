@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() 
+{
+    float Peso, Altura, IMC;
+    printf("Ingrese peso (kg) y altura (m): ");
+    scanf("%f %f", &Peso, &Altura);
+    IMC = Peso / (Altura * Altura);
+    if (IMC < 20.0) {
+        printf("Bajo peso\n");
+    } else {
+        if (IMC >= 20.0 && IMC <= 25.0) {
+            printf("Peso ideal\n");
+        } else {
+            printf("Excedido\n");
+        }
+    }
+    return 0;
+}
